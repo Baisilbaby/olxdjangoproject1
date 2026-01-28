@@ -1,0 +1,25 @@
+{% extends 'base.html'%}
+
+
+{% block body %}
+
+<h1>search results</h1>
+
+
+{% for i in pro %}
+    <div class="card">
+      <img src="/media/{{i.image}}" alt="{i.name}">
+      <div class="info">
+        <span>FEATURED</span>
+        <h3>₹{{i.price}}</h3>
+        <p>{{i.year}}</p>
+        <p>{{i.description}}</p>
+        <p>{{i.address}}</p>
+      </div>
+    </div>
+{% endfor %}
+
+
+
+      
+{% endblock %}

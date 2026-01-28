@@ -1,0 +1,282 @@
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: #f2f4f5;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 50px;
+    }
+
+    .top-bar-left {
+      display: flex;
+      align-items: center;
+    }
+    .select-location{
+        height: 45px;
+        width: 250px;
+    }
+    .search{
+        height: 33px;
+        width: 700px;
+    }
+    .magni{
+        height: 45px;
+        width: 45px;
+    }
+
+
+    .top-bar-left img {
+      height: 30px;
+      margin-right: 10px;
+    }
+
+    .top-bar-left select,
+    .top-bar-left input {
+      padding: 5px;
+      font-size: 14px;
+    }
+
+    .top-bar-left input {
+      margin-left: 15px;
+      width: 300px;
+    }
+
+    .top-bar-left button {
+      padding: 6px 10px;
+      background: black;
+      color: white;
+      border: none;
+      margin-left: 5px;
+      font-size: 14px;
+    }
+
+    .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .top-bar-right a {
+      text-decoration: none;
+      color: black;
+    }
+
+    .top-bar-right button {
+      background: #fff;
+      border: 2px solid #002f34;
+      border-radius: 20px;
+      padding: 6px 15px;
+      color: #002f34;
+      font-weight: bold;
+    }
+
+    /* Category Bar */
+    /* CATEGORY BAR */
+.category-bar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+/* hide scrollbar but keep scroll */
+.category-bar::-webkit-scrollbar {
+  display: none;
+}
+
+/* category links */
+.category-bar a {
+  text-decoration: none;
+  color: #002f34;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* hover effect */
+.category-bar a:hover {
+  background-color: #eaf7f6;
+  color: #002f34;
+}
+
+/* active category (optional) */
+.category-bar a.active {
+  background-color: #002f34;
+  color: #fff;
+}
+
+/* mobile friendly */
+@media (max-width: 768px) {
+  .category-bar {
+    padding: 10px;
+    gap: 12px;
+  }
+
+  .category-bar a {
+    font-size: 13px;
+  }
+}
+
+
+    /*body*/
+    .body{
+        margin-left: 100px;
+        margin-right: 100px;
+    }
+    /* Banner */
+    .banner {
+      margin: 20px;
+      text-align: center;
+    }
+
+    .banner img {
+      width: 90%;
+      max-width: 900px;
+    }
+
+    /* Recommendations */
+    .recommendations {
+      margin: 20px;
+    }
+
+    .recommendations h2 {
+      margin-bottom: 15px;
+    }
+
+    .product-list {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 200px;
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+      transition: all 0.4s ease-in-out;
+      background-color: #fff;
+    }
+    
+    .card:hover img {
+      object-fit: contain;
+    }
+    
+
+    .card .info {
+      padding: 10px;
+    }
+
+    .card .info span {
+      background: yellow;
+      font-size: 12px;
+      padding: 2px 4px;
+      display: inline-block;
+      margin-bottom: 5px;
+    }
+
+    .card h3 {
+      margin: 5px 0;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 12px;
+    }
+
+    .card p:last-child {
+      font-size: 11px;
+      color: #555;
+    }
+
+    /* edit and delete */
+
+    .action-buttons {
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+    }
+    
+    .btn {
+      padding: 8px 14px;
+      font-size: 14px;
+      border: none;
+      border-radius: 6px;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+    
+    .edit-btn {
+      background-color: #0275d8;
+      color: #fff;
+    }
+    
+    .edit-btn:hover {
+      background-color: #025aa5;
+    }
+    
+    .delete-btn {
+      background-color: #d9534f;
+      color: #fff;
+    }
+    
+    .delete-btn:hover {
+      background-color: #c9302c;
+    }
+/* Make whole card clickable but look normal */
+.product-list a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Ensure text inside card does NOT look like a link */
+.product-list a h3,
+.product-list a p,
+.product-list a span {
+  color: #002f34;
+  text-decoration: none;
+}
+
+/* Card hover effect like OLX */
+.product-list a:hover .card {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  transform: translateY(-3px);
+}
+
+/* Smooth animation */
+.card {
+  transition: all 0.25s ease;
+}
+
+/* Prevent nested buttons from inheriting link style */
+.action-buttons a {
+  color: #fff;
+  text-decoration: none;
+}

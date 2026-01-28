@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block head %}
+  
+{% endblock %}
+
+{% block body %}
+
+<!-- Banner -->
+<div class="body"> 
+  <div class="banner">
+    <img src="https://via.placeholder.com/900x100?text=Banner+Ad+Here" alt="Ad banner">
+  </div>
+
+  <!-- Fresh Recommendations -->
+  <div class="recommendations">
+    <h2>Fresh Recommendations</h2>
+    <div class="product-list">
+      {% for i in pro %}
+      <a href="/productview/{{ i.id }}">
+      <div class="card">
+        <img src="/media/{{ i.image }}" alt="{{ i.name }}">  
+        <div class="info">
+          <span class="featured">FEATURED</span>
+          <h3>₹{{ i.price }}</h3>
+          <p>{{ i.year }}</p>
+          <p>{{ i.description }}</p>
+          <p>{{ i.address }}</p>
+          <div class="action-buttons">
+            <a href="/editproduct/{{ i.id }}" class="btn edit-btn">Edit</a>
+            <a href="/deleteproduct/{{ i.id }}" class="btn delete-btn">Delete</a>
+          </div>
+        </div>
+      </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

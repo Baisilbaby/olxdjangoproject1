@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block head %}
+  <link rel="stylesheet" href="{% static 'css/deleteproduct.css' %}">
+{% endblock %}
+
+{% block body %}
+<div class="container">
+  <div class="delete-confirm-card">
+    <h2>Are you sure you want to delete <b>{{ del.name }}</b>?</h2>
+    <img src="/media/{{ del.image }}" alt="Product Image">
+    
+    <form method="post">
+      {% csrf_token %}
+      <div class="button-group">
+        <input type="submit" class="btn delete-btn" value="Delete">
+        <a href="/" class="btn cancel-btn">Cancel</a>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}

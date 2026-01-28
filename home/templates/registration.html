@@ -1,0 +1,31 @@
+{% extends 'base.html'%}
+{% load static%}
+{% block head %}
+  <link rel="stylesheet" href="{% static 'css/register.css' %}">
+{% endblock %}
+{% block body %}
+
+
+<div class="div" style="display:inline;">
+<form action="/saveuser/" method="post">
+    {% csrf_token %}
+    <h3>NAME<input type="text" name="name" id=""><br></h3>
+    <h3>email<input type="email" name="email" id=""><br></h3>
+    <h3>firstname<input type="text" name="firstname" id=""><br>
+    <h3>LATSNAME<input type="text" name="lastname" id=""><br>
+    <h3>PASSWORD<input type="password" name="password" id=""><br>
+    <h3>CONFIRMPASSWORD<input type="confirmpassword" name="confirmpassword" id=""><br>
+
+
+    <input type="submit" name="" id="">
+    
+</form>
+</div>    
+
+    
+  <h1>{{er}}</h1>
+  <h1>{{result}}</h1>
+  <h1>{{em}}</h1>
+
+      
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block head %}
+<link rel="stylesheet" href="{% static 'css/productview.css' %}">
+{% endblock %}
+
+{% block body %}
+
+<div class="product-container">
+
+  <!-- LEFT : IMAGE -->
+  <div class="product-image">
+    <img src="{{ pro.image.url }}" alt="{{ pro.name }}">
+  </div>
+
+  <!-- RIGHT : DETAILS -->
+  <div class="product-details">
+
+    <h1 class="price">₹ {{ pro.price }}</h1>
+    <p class="title">{{ pro.name }}</p>
+
+    <div class="meta">
+      <span>{{ pro.year }}</span>
+      <span>{{ pro.address }}</span>
+    </div>
+
+    <hr>
+
+    <h3>Description</h3>
+    <p class="description">{{ pro.description }}</p>
+
+    <div class="actions">
+      <button class="call-btn">📞 Call Seller</button>
+      <button class="chat-btn">💬 Chat</button>
+    </div>
+
+  </div>
+
+</div>
+
+{% endblock %}

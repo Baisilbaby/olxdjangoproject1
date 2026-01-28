@@ -1,0 +1,60 @@
+{%load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OLX Mockup</title>
+  <link rel="stylesheet" href="{% static 'css/home.css'%}">
+  {% block head %}
+  {% endblock %}
+
+  
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/OLX_New_Logo.png" alt="OLX">
+      <select class="select-location">
+        <option>India</option>
+        <option>kerala</option>
+        <option>tamil nadu</option>
+        <option>bihar</option>
+        <option>karnataka</option>
+        <option>assam</option>
+        <option>new delhi</option>
+
+      </select>
+      <form class="search" action="/search/" method="get">
+        <input name="qw" class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="magni" type="submit">🔍</button>
+
+      </form>
+
+      <span>{{user}}</span>
+    </div>
+    <div class="top-bar-right">
+      <span>ENGLISH ⌄</span>
+      <span>♡</span>
+      <a href="/login/">Login</a>
+      <a href="/addproduct/">  <button>+ SELL</button></a>
+    
+    </div>
+  </div>
+
+  <!-- Category Bar -->
+  <div class="category-bar">
+    {% for i in cat %}
+    <a href="/category/{{i.id}}">{{i.catname}}</a>
+  {% endfor %}
+  </div>
+
+ 
+{% block body %}
+{% endblock %}
+ 
+
+</body>
+</html>
